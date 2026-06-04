@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #main-nav {
+        list-style-type: none;
+        display: flex;
+        justify-content: space-evenly;
+        padding-left: 0;
+      }
+
+      #main-nav > div {
+        display: block;
+        border: 1px solid black;
+        flex-grow: 1;
+        text-align: center;
+        position: relative;
+        cursor: pointer;
+        a {
+          color: brown;
+        }
+      }
+      #main-nav > div:hover {
+        background-color: orange;
+        position: relative;
+      }
+      #main-nav > div:hover .dd {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        /* z-index: 3; */
+      }
+
+      .dd > div {
+        width: 100%;
+        border: 1px solid black;
+        background-color: lightgray;
+      }
+      .dd > div:hover {
+        background-color: orange;
+      }
+      .dd {
+        display: none;
+      }
+      #burger {
+        display: none;
+        width: 50px;
+        position: relative;
+      }
+      #sinist {
+        display: none;
+      }
+      /*anything here is paplied when a screen has 860 px or less.*/
+      @media screen and (max-width: 860px) {
+        #main-nav {
+          display: none;
+        }
+        #burger {
+          display: block;
+        }
+        #burger:hover + #main-nav,
+        #main-nav:hover {
+          display: block;
+          height: 20vh;
+          background-color: red;
+        }
+        #main-nav > div:hover .dd {
+          position: relative;
+        }
+      }
+      @media screen and (min-width: 1500px) {
+        #sinist {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <div class="container">
+        <nav>
+          <img id="burger" src="./images/hamburger.png" alt="burger" />
+          <div id="main-nav">
+            <div>
+              <a href="somelink.html">Link 1</a>
+              <!-- <div class="dd">
+                <div><a href="somelink.html">nest 1</a></div>
+                <div><a href="somelink.html">nest 2</a></div>
+                <div><a href="somelink.html">nest 3</a></div>
+              </div> -->
+            </div>
+            <div>
+              <a href="somelink.html">Link 2</a>
+              <div class="dd">
+                <div><a href="somelink.html">nest 1</a></div>
+                <div><a href="somelink.html">nest 2</a></div>
+                <div><a href="somelink.html">nest 3</a></div>
+              </div>
+            </div>
+            <div>
+              <a href="somelink.html">Link 3</a>
+              <!-- <div class="dd">
+                <div><a href="somelink.html">nest 1</a></div>
+                <div><a href="somelink.html">nest 2</a></div>
+                <div><a href="somelink.html">nest 3</a></div>
+              </div> -->
+            </div>
+            <div>
+              <a href="somelink.html">Link 4</a>
+
+              <!-- <div class="dd">
+                <div><a href="somelink.html">nest 1</a></div>
+                <div><a href="somelink.html">nest 2</a></div>
+                <div><a href="somelink.html">nest 3</a></div>
+              </div> -->
+            </div>
+            <div>
+              <a href="somelink.html">Link 5</a>
+              <div class="dd">
+                <div><a href="somelink.html">nest 1</a></div>
+                <div><a href="somelink.html">nest 2</a></div>
+                <div><a href="somelink.html">nest 3</a></div>
+              </div>
+            </div>
+          </div>
+        </nav>
+        <div>
+          <img id="sinist" src="images/duck.png" alt="Sinist" />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

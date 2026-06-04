@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #main-nav {
+        list-style-type: none;
+        display: flex;
+        justify-content: space-evenly;
+        padding-left: 0;
+      }
+
+      #main-nav > div {
+        display: block;
+        border: 1px solid black;
+        flex-grow: 1;
+        text-align: center;
+        position: relative;
+        cursor: pointer;
+        a {
+          color: brown;
+        }
+      }
+      #main-nav > div:hover {
+        background-color: orange;
+        position: relative;
+      }
+      #main-nav > div:hover .dd {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+
+      .dd > div {
+        width: 100%;
+        border: 1px solid black;
+      }
+      .dd > div:hover {
+        background-color: orange;
+      }
+      .dd {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div id="main-nav">
+        <div>
+          <a href="somelink.html">Link 1</a>
+          <div class="dd">
+            <div><a href="somelink.html">nest 1</a></div>
+            <div><a href="somelink.html">nest 2</a></div>
+            <div><a href="somelink.html">nest 3</a></div>
+          </div>
+        </div>
+        <div>
+          <a href="somelink.html">Link 2</a>
+          <div class="dd">
+            <div><a href="somelink.html">nest 1</a></div>
+            <div><a href="somelink.html">nest 2</a></div>
+            <div><a href="somelink.html">nest 3</a></div>
+          </div>
+        </div>
+        <div>
+          <a href="somelink.html">Link 3</a>
+          <div class="dd">
+            <div><a href="somelink.html">nest 1</a></div>
+            <div><a href="somelink.html">nest 2</a></div>
+            <div><a href="somelink.html">nest 3</a></div>
+          </div>
+        </div>
+        <div>
+          <a href="somelink.html">Link 4</a>
+          <div class="dd">
+            <div><a href="somelink.html">nest 1</a></div>
+            <div><a href="somelink.html">nest 2</a></div>
+            <div><a href="somelink.html">nest 3</a></div>
+          </div>
+        </div>
+        <div>
+          <a href="somelink.html">Link 5</a>
+          <div class="dd">
+            <div><a href="somelink.html">nest 1</a></div>
+            <div><a href="somelink.html">nest 2</a></div>
+            <div><a href="somelink.html">nest 3</a></div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </body>
+</html>

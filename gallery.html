@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        max-width: 1200px;
+        margin: auto;
+      }
+      .gallery {
+        display: flex;
+        flex-wrap: wrap;
+      }
+      .card {
+        padding: 1em;
+        display: flex;
+        flex-direction: column;
+        img {
+          height: 200px;
+          object-fit: cover;
+        }
+        h3 {
+          margin-bottom: 0;
+          object-fit: cover;
+          object-position: center;
+        }
+      }
+      .width25 {
+        width: 250px;
+      }
+      .btn {
+        min-height: 4em;
+        display: inline-block;
+        border-radius: 10px;
+        padding: 0.1em;
+        cursor: pointer;
+        background-color: orange;
+        color: purple;
+        font-weight: bold;
+      }
+      .btn:hover {
+        background-color: purple;
+        color: orange;
+      }
+      .btn:active {
+        transform: translate(5px, 5px);
+        box-shadow: 0 0 0 lightgray;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="gallery container">
+      <div class="card width25">
+        <img src="./images/wood_floor.png" alt="Eli's images" />
+        <h3>wood_floor</h3>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus,
+          tempora dolore. Quis fuga repellendus totam qui nisi, voluptates hic
+          nam?
+        </p>
+        <button class="btn">Learn More!</button>
+      </div>
+      <div class="card width25">
+        <img src="./images/grimm.png" alt="Eli's images" />
+        <h3>Grimm</h3>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus,
+          tempora dolore. Quis fuga repellendus totam qui nisi, voluptates hic
+          nam?
+        </p>
+      </div>
+      <div class="card width25">
+        <img src="./images/Griefer.png" alt="Eli's images" />
+        <h3>Griefer</h3>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus,
+          tempora dolore. Quis fuga repellendus totam qui nisi, voluptates hic
+          nam?
+        </p>
+      </div>
+      <div class="card width25">
+        <img src="./images/V1.jpg" alt="Eli's images" />
+        <h3>V1</h3>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus,
+          tempora dolore. Quis fuga repellendus totam qui nisi, voluptates hic
+          nam?
+        </p>
+      </div>
+      <div class="card width25">
+        <img src="./images/duck.png" alt="Eli's images" />
+        <h3>Sinist</h3>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus,
+          tempora dolore. Quis fuga repellendus totam qui nisi, voluptates hic
+          nam?
+        </p>
+      </div>
+      <div class="card width25">
+        <img src="./images/Finn.jpeg" alt="Eli's images" />
+        <h3>Finn</h3>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus,
+          tempora dolore. Quis fuga repellendus totam qui nisi, voluptates hic
+          nam?
+        </p>
+      </div>
+      <div class="card width25">
+        <img
+          src="./images/V2 shortly before getting coined.jpeg"
+          alt="Eli's images"
+        />
+        <h3>V2</h3>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus,
+          tempora dolore. Quis fuga repellendus totam qui nisi, voluptates hic
+          nam?
+        </p>
+      </div>
+      <div class="card width25">
+        <img src="./images/Corpse Of King Minos.jpeg" alt="Eli's images" />
+        <h3>Corpse of King Minos</h3>
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus,
+          tempora dolore. Quis fuga repellendus totam qui nisi, voluptates hic
+          nam?
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
